@@ -1,0 +1,14 @@
+[project]
+name = "wired-scraper"
+version = "0.1.0"
+description = "Scraper artikel Wired.com per kategori menggunakan Selenium"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.136.1",
+    "selenium>=4.20.0",
+    "uvicorn>=0.46.0",
+]
+ 
+[tool.uv]
+dev-dependencies = []
+ 

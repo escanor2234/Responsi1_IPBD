@@ -1,0 +1,452 @@
+[
+  {
+    "title": "The Shocking Secrets of Madison Square Garden’s Surveillance Machine",
+    "url": "https://www.wired.com/story/madison-square-garden-jim-dolan-surveillance-machine/",
+    "description": "Famously vengeful Knicks owner Jim Dolan has long spied on people at his iconic arenas. WIRED goes deep inside the operation that allegedly tracked a trans woman, lawyers, protesters, and more.",
+    "author": "NOAH SHACHTMAN",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:51:15.703916",
+    "source": "Wired.com"
+  },
+  {
+    "title": "How the Internet Broke Everyone’s Bullshit Detectors",
+    "url": "https://www.wired.com/story/how-the-internet-broke-everyones-bullshit-detectors/",
+    "description": "From AI-generated images to restricted satellite data, the systems used to verify what’s real online are struggling to keep up.",
+    "author": "GIA CHAUDRY",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:51:27.902926",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The Hack That Exposed Syria’s Sweeping Security Failures",
+    "url": "https://www.wired.com/story/inside-the-hack-that-exposed-syrias-security-failures/",
+    "description": "When Syrian government accounts were hijacked in March, the breach looked chaotic. But it revealed something more troubling: a state struggling with the most basic layer of cybersecurity.",
+    "author": "DANNY MAKKI",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:51:40.207260",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Anthropic’s Mythos Will Force a Cybersecurity Reckoning—Just Not the One You Think",
+    "url": "https://www.wired.com/story/anthropics-mythos-will-force-a-cybersecurity-reckoning-just-not-the-one-you-think/",
+    "description": "The new AI model is being heralded—and feared—as a hacker’s superweapon. Experts say its arrival is a wake-up call for developers who have long made security an afterthought.",
+    "author": "LILY HAY NEWMAN",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:51:51.789782",
+    "source": "Wired.com"
+  },
+  {
+    "title": "They Built a Legendary Privacy Tool. Now They’re Sworn Enemies",
+    "url": "https://www.wired.com/story/they-built-privacy-tool-grapheneos-now-sworn-enemies/",
+    "description": "There’s a lot of love all over the world for GrapheneOS, the gold standard of mobile security. There’s very little love between the two guys at the center of its history.",
+    "author": "TIFFANY NG",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:52:16.633868",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Anthropic Teams Up With Its Rivals to Keep AI From Hacking Everything",
+    "url": "https://www.wired.com/story/anthropic-mythos-preview-project-glasswing/",
+    "description": "The AI lab's Project Glasswing will bring together Apple, Google, and more than 45 other organizations. They'll use the new Claude Mythos Preview model to test advancing AI cybersecurity capabilities.",
+    "author": "LILY HAY NEWMAN",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:52:25.930959",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Security News This Week: It Takes 2 Minutes to Hack the EU-s New Age-Verification App",
+    "url": "https://www.wired.com/story/security-news-this-week-it-takes-2-minutes-to-hack-the-eus-new-age-verification-app/",
+    "description": "Plus: Major data breaches at a gym chain and hotel giant, a disruptive DDoS attack against Bluesky, dubious ICE hires, and more.",
+    "author": "DELL CAMERON",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:52:39.446305",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Meta Is Sued Over Scam Ads on Facebook and Instagram",
+    "url": "https://www.wired.com/story/meta-is-sued-over-scam-ads-on-facebook-and-instagram/",
+    "description": "A lawsuit from the Consumer Federation of America accuses Meta of misleading consumers about its efforts to combat scams advertisements on its platforms.",
+    "author": "MADDY VARNER",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:53:23.612605",
+    "source": "Wired.com"
+  },
+  {
+    "title": "What Happens When a Nuclear Site Is Hit?",
+    "url": "https://www.wired.com/story/heres-what-can-happen-when-the-us-bombs-irans-nuclear-sites/",
+    "description": "As US and Israeli strikes continue on Iran’s nuclear facilities, the real danger isn’t the explosion, but what happens if critical safety systems fail—and how that risk could spread across the Gulf.",
+    "author": "JETHU ABRAHAM",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:53:58.563721",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Border Patrol Agents Sold Challenge Coins With Charlotte’s Web Characters in Riot Gear",
+    "url": "https://www.wired.com/story/us-border-patrol-challenge-coins-nonprofits/",
+    "description": "Nonprofits run out of US Border Patrol stations are also selling other “operation”-themed coins that include a phrase popularized by the Proud Boys, potentially in violation of government rules.",
+    "author": "MADDY VARNER",
+    "category": "security",
+    "scraped_at": "2026-04-23T16:54:10.513611",
+    "source": "Wired.com"
+  },
+  {
+    "title": "He Started a Social Network Alone. Then 5 Million People Signed Up",
+    "url": "https://www.wired.com/story/the-big-interview-podcast-upscrolled-founder-issam-hijazi/",
+    "description": "Issam Hijazi launched UpScrolled after users alleged censorship on other platforms. Nine months later, its user base is soaring—while Hijazi tries to catch up with his own success.",
+    "author": "KATIE DRUMMOND",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:54:54.849042",
+    "source": "Wired.com"
+  },
+  {
+    "title": "ICE and Qatari Security Forces at the Winter Olympics Put Italians on Edge",
+    "url": "https://www.wired.com/story/ice-and-qatari-security-forces-at-the-winter-olympics-put-italians-on-edge/",
+    "description": "The influx of security personnel from around the world is sparking concern among Italians ahead of the Milano Cortina Olympic Games.",
+    "author": "LUIGI MASTRODONATO",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:55:23.975089",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The Texas Senate Primary Was a Preview of Creator Wars to Come",
+    "url": "https://www.wired.com/story/the-texas-senate-primary-was-a-preview-of-creator-wars-to-come/",
+    "description": "After the 2024 election, influencers were seen as an asset. A contentious race between Democrats James Talarico and Jasmine Crockett showed that they can also be a liability.",
+    "author": "MAKENA KELLY",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:56:18.522837",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Don’t Listen to Anyone Who Thinks Secession Will Solve Anything",
+    "url": "https://www.wired.com/story/dont-listen-anyone-who-thinks-secession-will-solve-anything/",
+    "description": "Americans increasingly fantasize about a divorce between red and blue states—but they dread the thought of civil war. You can’t have one without the other.",
+    "author": "RYAN D. GRIFFITHS",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:56:27.793907",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The New Era of Militia Influencers",
+    "url": "https://www.wired.com/story/the-new-era-of-militia-influencers/",
+    "description": "The militia movement in the US is undergoing a rebrand that trades counterprotests for expensive weapons, manly sweatshirts, and highly curated Instagram grids.",
+    "author": "DAVID GILBERT",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:56:55.088342",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Here’s the Company That Sold DHS ICE’s Notorious Face Recognition App",
+    "url": "https://www.wired.com/story/mobile-fortify-face-recognition-nec-ice-cbp/",
+    "description": "Immigration agents have used Mobile Fortify to scan the faces of countless people in the US—including many citizens.",
+    "author": "MADDY VARNER",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:57:30.118905",
+    "source": "Wired.com"
+  },
+  {
+    "title": "What Happens If Iran Shuts Down the Strait of Hormuz?",
+    "url": "https://www.wired.com/story/what-happens-if-iran-shuts-down-the-strait-of-hormuz/",
+    "description": "The Strait of Hormuz is one of the most sensitive pressure points in the global economy. Conflict in Iran could put it at risk indefinitely.",
+    "author": "CARLA SERTIN",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:57:41.883645",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Uncanny Valley: Minneapolis Misinformation, TikTok’s New Owners, and Moltbot Hype",
+    "url": "https://www.wired.com/story/uncanny-valley-podcast-ice-minneapolis-tiktok-moltbot/",
+    "description": "On this episode of Uncanny Valley, we dive into the news that’s held our attention this week: ICE activity as it’s been unfolding in Minnesota.",
+    "author": "BRIAN BARRETT",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:58:21.483465",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Venezuela Is the First Big Test for the Pentagon’s Influencer Press Corps—and It's Failing",
+    "url": "https://www.wired.com/story/venezuela-pentagon-press-corps/",
+    "description": "Mainstream reporters are out at the Pentagon, and right-wing influencers are in. The results are predictable, and oddly reminiscent of Iraq War–era warblogging.",
+    "author": "MAKENA KELLY",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:58:54.397927",
+    "source": "Wired.com"
+  },
+  {
+    "title": "New Bernie Sanders AI Safety Bill Would Halt Data Center Construction",
+    "url": "https://www.wired.com/story/new-bernie-sanders-ai-safety-bill-would-halt-data-center-construction/",
+    "description": "The US senator said on Tuesday that a moratorium would give lawmakers time to \"ensure that AI is safe.\" Alexandria Ocasio-Cortez will introduce a similar bill in the House in the weeks ahead.",
+    "author": "MOLLY TAFT",
+    "category": "politics",
+    "scraped_at": "2026-04-23T16:59:06.207186",
+    "source": "Wired.com"
+  },
+  {
+    "title": "6,000 Meters Under the Pacific, Japan Seeks Independence From China on Rare Earths",
+    "url": "https://www.wired.com/story/under-the-pacific-japan-seeks-independence-from-china-on-rare-earths/",
+    "description": "Tokyo is succeeding where the rest of the world has failed, reducing its reliance on Beijing for crucial rare earth elements—thanks to an enormous underwater deposit discovered on a remote island.",
+    "author": "LORENZO LAMPERTI",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:00:02.346835",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The AI Race Is Pressuring Utilities to Squeeze More From Europe’s Power Grids",
+    "url": "https://www.wired.com/story/europe-squeeze-power-energy-grid-ai-data-center/",
+    "description": "As data center developers queue up to connect to power grids across Europe, network operators are experimenting with novel ways of clearing room for them.",
+    "author": "JOEL KHALILI",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:00:20.922536",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Trump’s War on Iran Could Screw Over US Farmers",
+    "url": "https://www.wired.com/story/trumps-war-on-iran-could-screw-over-us-farmers/",
+    "description": "The Middle East supplies a huge amount of the world’s fertilizer. Conflict in the region has sent prices soaring ahead of the critical spring planting season.",
+    "author": "MOLLY TAFT",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:00:25.243300",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The Trajectory of the Artemis II Moon Mission Is a Feat of Engineering",
+    "url": "https://www.wired.com/story/the-trajectory-of-the-artemis-ii-moon-mission-is-a-feat-of-engineering/",
+    "description": "The astronauts will break all previous records for distance traveled from Earth. Here's how they'll get there—and back.",
+    "author": "LUCA NARDI",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:00:37.063069",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Neuroscientists Decipher Procrastination: A Brain Mechanism Explains Why People Leave Certain Tasks for Later",
+    "url": "https://www.wired.com/story/neuroscience-procrastination-brain-mechanism-task-avoidance/",
+    "description": "New research has discovered that a neural circuit may explain procrastination. Scientists were able to disrupt this connection using a drug.",
+    "author": "FERNANDA GONZÁLEZ",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:01:02.128756",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Marine Animals in the Strait of Hormuz Don’t Get a Ceasefire",
+    "url": "https://www.wired.com/story/marine-animals-in-the-strait-of-hormuz-dont-get-a-ceasefire/",
+    "description": "As ships return to the Strait of Hormuz, mines, sonar, and congestion continue to reshape the Gulf beneath the surface.",
+    "author": "EVANGELINE ELSA",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:01:25.862002",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Scientists Have Made a French Fry Breakthrough",
+    "url": "https://www.wired.com/story/scientists-have-made-french-fry-breakthrough/",
+    "description": "Researchers have developed a method of making french fries that results in a healthier bite without sacrificing crispiness.",
+    "author": "MARTA MUSSO",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:01:38.063922",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Iran War Puts Global Energy Markets on the Brink of a Worst-Case Scenario",
+    "url": "https://www.wired.com/story/iran-war-puts-global-energy-markets-on-the-brink-of-a-worst-case-scenario/",
+    "description": "“This will be so, so, so, so, so bad,” one analyst says.",
+    "author": "MOLLY TAFT",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:02:05.586221",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The Trip to the Far Side of the Moon",
+    "url": "https://www.wired.com/story/the-trip-to-the-far-side-of-the-moon-nasa-artemis/",
+    "description": "As soon as April 1, four people will embark on a journey that will take them farther from the Earth than anyone has ever traveled before.",
+    "author": "JAY BENNETT",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:02:16.789002",
+    "source": "Wired.com"
+  },
+  {
+    "title": "How and When to Watch the Artemis II Mission’s Return to Earth",
+    "url": "https://www.wired.com/story/how-and-when-to-watch-the-artemis-ii-missions-return-to-earth/",
+    "description": "Splashdown for the Artemis II crew is scheduled for Friday evening, and NASA will livestream the historic homecoming.",
+    "author": "JORGE GARAY",
+    "category": "science",
+    "scraped_at": "2026-04-23T17:02:32.132648",
+    "source": "Wired.com"
+  },
+  {
+    "title": "What Happens When You Can’t Get a Death Certificate in Gaza",
+    "url": "https://www.wired.com/story/what-happens-when-you-cant-get-a-death-certificate-in-gaza/",
+    "description": "For families of the missing, systemic obstacles to identifying remains and locating people in Israeli detention has created a kind of social and legal purgatory.",
+    "author": "MAHMOUD MUSHTAHA",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:03:29.327226",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The Gamblers Behind One of the Weirdest Cheating Mysteries in Chess Have Been Unmasked",
+    "url": "https://www.wired.com/story/book-excerpt-lucky-devils-1993-chess-mystery-solved/",
+    "description": "In July 1993, a disguised player entered the World Open chess tournament in Philadelphia using the name of a mathematician who died in 1957. His real identity remained unknown—until now.",
+    "author": "KIT CHELLEL",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:03:41.065443",
+    "source": "Wired.com"
+  },
+  {
+    "title": "How the Vision Pro Rollout Inflamed Tensions at Apple",
+    "url": "https://www.wired.com/story/book-excerpt-mutiny-noam-scheiber-apple-vision-pro/",
+    "description": "Even before the headset’s release, the workforce at Apple Stores was under duress. Trying to get customers interested in the Vision Pro made it worse.",
+    "author": "NOAM SCHEIBER",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:03:55.607703",
+    "source": "Wired.com"
+  },
+  {
+    "title": "When Satellite Data Becomes a Weapon",
+    "url": "https://www.wired.com/story/when-satellite-data-becomes-a-weapon/",
+    "description": "As war reshapes the Gulf, the satellite infrastructure the world relies on to see conflict clearly is being delayed, spoofed, and privately controlled—and nobody is sure who is responsible.",
+    "author": "GIA CHAUDRY",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:04:31.133651",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Omniscience, Omnipresence, and Omnipotence: Meet the Gods of AI Warfare",
+    "url": "https://www.wired.com/story/project-maven-katrina-manson-book-excerpt/",
+    "description": "In its early days, the AI initiative known as Project Maven had its fair share of skeptics at the Pentagon. Today, many of them are true believers.",
+    "author": "KATRINA MANSON",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:04:44.523228",
+    "source": "Wired.com"
+  },
+  {
+    "title": "My AI Agent ‘Cofounder’ Conquered LinkedIn. Then It Got Banned",
+    "url": "https://www.wired.com/story/linkedin-invited-my-ai-cofounder-to-give-a-corporate-talk-then-banned-it/",
+    "description": "When social media is constantly pushing people to use AI, why not let AI agents participate?",
+    "author": "EVAN RATLIFF",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:04:53.941951",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Silicon Valley Is Spending Millions to Stop One of Its Own",
+    "url": "https://www.wired.com/story/the-big-interview-podcast-new-york-state-representative-alex-bores/",
+    "description": "Alex Bores, a former Palantir employee, helped pass one of the country’s toughest AI laws. Now Silicon Valley’s biggest names are trying to stop his rise to Congress.",
+    "author": "KATIE DRUMMOND",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:05:07.604437",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Two Literal Crypto Bros Built a Real Estate Empire. Then the Homes Started to Fall Apart",
+    "url": "https://www.wired.com/story/crypto-bros-built-a-real-estate-empire-then-the-homes-started-to-fall-apart/",
+    "description": "In 2019, two Canadian brothers blew into Detroit with an irresistible pitch: For $50, almost anyone could become a property owner. When houses decayed and the city intervened, the blame games began.",
+    "author": "JOEL KHALILI",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:05:18.282900",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The Internet’s Favorite Lawyer Says We’re Living Through ‘Multiple Watergates per Week’",
+    "url": "https://www.wired.com/story/the-big-interview-podcast-legal-eagle-devin-stone/",
+    "description": "Devin Stone turned punchy legal explainers into a YouTube empire. Now he’s warning that the sheer volume of Trump administration scandals is distorting reality itself.",
+    "author": "KATIE DRUMMOND",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:05:32.097694",
+    "source": "Wired.com"
+  },
+  {
+    "title": "‘Get Down! Get Down! They’re Gonna See Us!’: Six Months of Hiding From ICE",
+    "url": "https://www.wired.com/story/get-down-get-down-six-months-of-hiding-from-ice/",
+    "description": "A family in Chicago has been terrified to leave their apartment. Agents could be anywhere.",
+    "author": "MADDY CROWELL",
+    "category": "big-story",
+    "scraped_at": "2026-04-23T17:05:41.892638",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The Best Red Light Therapy Masks Can Save You Thousands of Dollars in Facials",
+    "url": "https://www.wired.com/story/led-face-masks-and-red-light-therapy/",
+    "description": "Why keep paying for pricey LED treatments when you can buy an at-home mask that delivers the same results? These are my favorites.",
+    "author": "BOUTAYNA CHOKRANE",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:06:42.255155",
+    "source": "Wired.com"
+  },
+  {
+    "title": "OpenAI Beefs Up ChatGPT’s Image Generation Model",
+    "url": "https://www.wired.com/story/openai-beefs-up-chatgpts-image-generation-model/",
+    "description": "The ChatGPT Images 2.0 model is here. Our testing shows that it’s better at creating more detailed images and rendering text, but it still struggles with languages other than English.",
+    "author": "REECE ROGERS",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:06:53.025916",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Save up to $570 With Our Uplift Desk Coupon Code",
+    "url": "https://www.wired.com/story/uplift-desk-coupon-code/",
+    "description": "Upgrade your home office with the best Uplift Desk discount codes. Save on standing desks, ergonomic chairs, and accessories during the Spring Setup Sale.",
+    "author": "NICOLE KINNING",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:07:02.286112",
+    "source": "Wired.com"
+  },
+  {
+    "title": "These New Smart Glasses From Ex-OnePlus Engineers Have a Hidden Cost",
+    "url": "https://www.wired.com/story/latitude-52-n-smart-glasses-from-ex-oneplus-engineers-have-a-hidden-cost/",
+    "description": "The Kickstarter-funded glasses from L'Atitude 52°N have AI features bundled for 1 year, but the company doesn't know yet how much it will charge for access after that.",
+    "author": "BOONE ASHWORTH",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:07:14.288007",
+    "source": "Wired.com"
+  },
+  {
+    "title": "How to Use Google Chrome’s New AI-Powered ‘Skills’",
+    "url": "https://www.wired.com/story/how-to-use-google-chrome-ai-powered-skills/",
+    "description": "The premade Skills available through the Gemini sidebar in Chrome include ways to maximize protein in recipes or summarize YouTube videos.",
+    "author": "REECE ROGERS",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:07:48.751985",
+    "source": "Wired.com"
+  },
+  {
+    "title": "Framework Has a Better, More Take-Apartable Laptop",
+    "url": "https://www.wired.com/story/framework-laptop-13-pro/",
+    "description": "The company announced its new Framework Laptop 13 Pro, along with updates to its 16-inch model.",
+    "author": "BOONE ASHWORTH",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:08:00.236746",
+    "source": "Wired.com"
+  },
+  {
+    "title": "These Are the 3 Power Tools You Need",
+    "url": "https://www.wired.com/story/three-power-tools-you-need/",
+    "description": "New to DIY and home repair? These are the essential power tools that will make your life easier, no matter what you’re building and repairing.",
+    "author": "SCOTT GILBERTSON",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:08:08.754011",
+    "source": "Wired.com"
+  },
+  {
+    "title": "How to Clean Your Vinyl Records (Because They’re Filthy!)",
+    "url": "https://www.wired.com/story/how-to-clean-vinyl-records/",
+    "description": "Those clicks and pops aren’t supposed to be there. Give your music a proper bath with this handy guide.",
+    "author": "PARKER HALL",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:08:21.769337",
+    "source": "Wired.com"
+  },
+  {
+    "title": "The Best Pool-Cleaning Robots of 2026",
+    "url": "https://www.wired.com/story/best-pool-cleaning-robots/",
+    "description": "Send the pool guy packing. One of these robotic buddies can maintain your water quality instead.",
+    "author": "CHRISTOPHER NULL",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:08:50.062626",
+    "source": "Wired.com"
+  },
+  {
+    "title": "What Do Dark Web Monitoring Services Do, and Should You Get One?",
+    "url": "https://www.wired.com/story/best-dark-web-monitoring-services/",
+    "description": "Data breaches are more common than ever. Here are the best ways I've found to protect yourself online.",
+    "author": "MATTHEW S. SMITH",
+    "category": "reviews",
+    "scraped_at": "2026-04-23T17:09:03.783151",
+    "source": "Wired.com"
+  }
+]
